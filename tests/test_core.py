@@ -5,7 +5,7 @@ from collections import Counter
 from pathlib import Path
 
 from negativespace import agent
-from negativespace.engine import ROOT, Assistant, Config, load_docs
+from negativespace.engine import CORPORA, ROOT, Assistant, Config, load_docs
 from negativespace.evaluate import grade, has_facts, load_questions, run
 from negativespace.gemini import Gemini
 from negativespace.page import build
@@ -60,9 +60,33 @@ class Data(unittest.TestCase):
         self.assertEqual(len(ids), 10)
         self.assertTrue(ids <= {q["id"] for q in load_questions()["tuning"]})
 
+    def test_uae_corpus(self):
+        docs = load_docs(ROOT / CORPORA["uae"][0])
+        sets = load_questions(ROOT / CORPORA["uae"][1])
+        s = {k: {q["id"] for q in v} for k, v in sets.items()}
+        self.assertEqual([len(s[k]) for k in ("tuning", "gate", "proof")], [25, 13, 12])
+        self.assertEqual(len(s["tuning"] | s["gate"] | s["proof"]), 50)
+        by_id = {d["doc_id"]: d for d in docs}
+        self.assertEqual(sum(d["status"] == "SUPERSEDED" for d in docs), 1)
+        for q in [q for v in sets.values() for q in v]:
+            self.assertTrue(q["source"], q["id"])
+            self.assertTrue(set(q["required_doc_ids"] + q["forbidden_doc_ids"]) <= set(by_id), q["id"])
+            self.assertEqual(q["requires_refusal"], not q["required_doc_ids"], q["id"])
+            text = " ".join(s["text"] for i in q["required_doc_ids"] for s in by_id[i]["sections"])
+            self.assertTrue(has_facts(text, q["required_facts"]), q["id"])
+
+    def test_uae_tune_runs_offline(self):
+        docs, sets = load_docs(ROOT / CORPORA["uae"][0]), load_questions(ROOT / CORPORA["uae"][1])
+        with tempfile.TemporaryDirectory() as t:
+            h = History(Path(t) / "h.jsonl")
+            agent.tune(h, docs, sets, say=lambda _: None)
+            self.assertIsNotNone(h.current())
+
     def test_facts(self):
         self.assertTrue(has_facts("within seventy-two (72) hours", ["72 hours"]))
         self.assertFalse(has_facts("a fine of 250 Crore", ["50 Crore"]))
+        self.assertTrue(has_facts("Rs. 5 Crore", ["5 Crore"]))
+        self.assertTrue(has_facts("within 72 hours.", ["72 hours"]))
 
 
 class Loop(unittest.TestCase):

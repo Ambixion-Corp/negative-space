@@ -61,7 +61,14 @@ def tokens(text):
     return out
 
 
-def load_docs(path=ROOT / "data/india_regulatory_docs.json"):
+# Each corpus is a document file plus its 50-question benchmark in the same format.
+CORPORA = {
+    "india": ("data/india_regulatory_docs.json", "data/india_50q_benchmark.json"),
+    "uae": ("data/uae_regulatory_docs.json", "data/uae_50q_benchmark.json"),
+}
+
+
+def load_docs(path=ROOT / CORPORA["india"][0]):
     return json.loads(Path(path).read_text(encoding="utf-8"))
 
 

@@ -15,7 +15,7 @@ An agent that takes a company's document assistant, tests it, works out why answ
 | 3 | Check the judge | Someone grades 20 answers by hand; we report how often Gemini agrees | Navin | Not started |
 | 4 | English + Arabic check | 10 paired questions run on Gemini; Arabic wording checked by an Arabic reader | Navin | Questions drafted, unchecked |
 | 5 | DSPy comparison | Default, DSPy, ours without gate and ours with gate, on the same questions and scoring | Archit | Code written and tested with a fake model; needs the key for real numbers |
-| 6 | UAE documents and 50 new questions | Official UAE sources with page references, plus one outdated circular | Navin | Not started |
+| 6 | UAE documents and 50 new questions | Official UAE sources with page references, plus one outdated circular | Navin | Drafted: 7 documents, 50 questions, `--corpus uae`. Page checks and a real outdated circular still needed, see [`UAE_CORPUS.md`](UAE_CORPUS.md) |
 | 7 | Web page and Cloud Run hosting | Live before/after, gate log, history, gap report | Purvansh | Local results page built; hosting not started |
 | 8 | Pilot company, deck, 3-minute video | One real assistant tested; video shows a real run | Andy, Aashim | Not started |
 

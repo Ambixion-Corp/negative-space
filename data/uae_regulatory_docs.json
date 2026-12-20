@@ -1,0 +1,254 @@
+[
+  {
+    "doc_id": "DOC-UAE-01",
+    "title": "Federal Decree-Law No. 45 of 2021 on the Protection of Personal Data (PDPL)",
+    "source_authority": "UAE Government (UAE Legislation portal); regulator: UAE Data Office",
+    "source_url": "https://uaelegislation.gov.ae/en/legislations/1972/download",
+    "version": "v2021.09",
+    "status": "CURRENT",
+    "trust_tier": 1,
+    "effective_date": "2022-01-02",
+    "supersedes": [],
+    "page_note": "Printed page numbers of the official English PDF.",
+    "sections": [
+      {
+        "section_id": "Art 2(2)",
+        "heading": "Scope and Exclusions",
+        "pages": "pp. 6-7",
+        "text": "Article 2(2): The PDPL does not apply to: Government Data; government entities that control or process personal data; personal data held by security and judicial authorities; a data subject processing their own data for personal purposes; personal health data that has its own legislation; personal banking and credit data that has its own legislation; and companies and establishments located in free zones that have their own special legislation on personal data protection."
+      },
+      {
+        "section_id": "Art 6",
+        "heading": "Conditions for Consent",
+        "pages": "pp. 9-10",
+        "text": "Article 6: Where processing relies on consent, the controller must be able to prove the data subject's consent. Consent must be given in a clear, simple, unambiguous and easily accessible manner, in writing or in electronic form. The data subject must be told of the right to withdraw consent, and withdrawal must be easy. The data subject may withdraw consent at any time; withdrawal does not affect processing carried out lawfully before it."
+      },
+      {
+        "section_id": "Art 9",
+        "heading": "Personal Data Breach Notification",
+        "pages": "pp. 13-14",
+        "text": "Article 9: When a controller becomes aware of a breach that prejudices the privacy, confidentiality or security of a data subject's personal data, it must notify the UAE Data Office within the period set by the Executive Regulations. The PDPL itself sets no fixed number of hours or days. The notice must state the nature, form, causes and approximate number of affected records, the Data Protection Officer's details, the likely effects, the corrective measures taken, and supporting documents. The controller must also notify the data subject where the breach prejudices their privacy. A processor must notify the controller as soon as it becomes aware of a breach."
+      },
+      {
+        "section_id": "Art 10",
+        "heading": "Data Protection Officer",
+        "pages": "pp. 14-15",
+        "text": "Article 10: Both the controller and the processor must appoint a Data Protection Officer (DPO) where (a) processing causes a high risk to privacy because of new technologies or the volume of data, (b) processing involves a systematic and comprehensive assessment of sensitive personal data, including profiling and automated processing, or (c) a large volume of sensitive personal data is processed. The DPO may be an employee or an authorised person, inside or outside the State, and the DPO's contact details must be notified to the Data Office."
+      },
+      {
+        "section_id": "Art 22 & Art 23",
+        "heading": "Cross-Border Transfer of Personal Data",
+        "pages": "pp. 25-26",
+        "text": "Article 22: Personal data may be transferred outside the State where the destination country has personal data protection legislation covering the key provisions, including a judicial or regulatory authority, or where the State has joined a bilateral or multilateral agreement on personal data protection with that country; these cases are approved by the Data Office. Article 23: Where there is no adequate level of protection, personal data may still be transferred in limited cases, including under a contract that binds the recipient to the PDPL's measures, with the data subject's express consent where it does not conflict with public or security interests, where needed for judicial claims, to perform a contract with the data subject, for international judicial cooperation, or to protect the public interest."
+      },
+      {
+        "section_id": "Art 25, Art 29 & Art 31",
+        "heading": "Grievances, Transition Period and Entry into Force",
+        "pages": "pp. 27-29",
+        "text": "Article 25: A person may file a grievance against a Data Office decision with the Director General of the Data Office within 30 days of being notified of the decision, and the grievance must be decided within 30 days of its submission. A grievance must be filed before a court challenge to the decision. Article 29: Controllers and processors must regularise their position within six (6) months of the date the Executive Regulations are issued; the Council of Ministers may extend this period. Article 31: The Decree-Law came into force on 2 January 2022. Article 26: administrative penalties are set by a Council of Ministers decision; the PDPL itself states no fine amounts."
+      }
+    ]
+  },
+  {
+    "doc_id": "DOC-UAE-02",
+    "title": "Federal Decree-Law No. 47 of 2022 on the Taxation of Corporations and Businesses (Corporate Tax Law)",
+    "source_authority": "UAE Ministry of Finance (unofficial English translation, as issued December 2022)",
+    "source_url": "https://mof.gov.ae/wp-content/uploads/2022/12/Federal-Decree-Law-No.-47-of-2022-EN.pdf",
+    "version": "v2022.12",
+    "status": "CURRENT",
+    "trust_tier": 1,
+    "effective_date": "2022-12-24",
+    "supersedes": [],
+    "page_note": "Page numbers of the MoF English PDF (56 pages). Later amendments (e.g. Federal Decree-Law No. 60 of 2023) are not included in this copy.",
+    "sections": [
+      {
+        "section_id": "Art 3",
+        "heading": "Corporate Tax Rate",
+        "pages": "p. 6",
+        "text": "Article 3(1): Corporate Tax is imposed on Taxable Income at 0% (zero percent) on the portion not exceeding the amount specified in a decision issued by the Cabinet, and at 9% (nine percent) on Taxable Income that exceeds that amount. Article 3(2): A Qualifying Free Zone Person pays 0% on Qualifying Income and 9% on Taxable Income that is not Qualifying Income. The Decree-Law itself does not state the AED amount of the 0% band; that amount is set by a separate Cabinet decision."
+      },
+      {
+        "section_id": "Art 18",
+        "heading": "Qualifying Free Zone Person",
+        "pages": "p. 22",
+        "text": "Article 18(1): A Qualifying Free Zone Person must maintain adequate substance in the State, derive Qualifying Income as specified by Cabinet decision, not have elected to be subject to Corporate Tax under Article 19, comply with Articles 34 (transfer pricing) and 55 (transfer pricing documentation), and meet any other conditions set by the Minister. Article 18(2): A Qualifying Free Zone Person that fails any condition at any time during a Tax Period ceases to be a Qualifying Free Zone Person from the beginning of that Tax Period."
+      },
+      {
+        "section_id": "Art 21",
+        "heading": "Small Business Relief",
+        "pages": "p. 25",
+        "text": "Article 21(1): A Resident Person may elect to be treated as not having derived any Taxable Income for a Tax Period where its Revenue for that Tax Period and previous Tax Periods does not exceed a threshold set by the Minister, and it meets the other conditions set by the Minister. Article 21(2): Where Small Business Relief applies, the provisions on Exempt Income, Reliefs, Deductions, Tax Loss relief and Article 55 do not apply."
+      },
+      {
+        "section_id": "Art 23",
+        "heading": "Participation Exemption",
+        "pages": "p. 26",
+        "text": "Article 23(2): A Participating Interest means a 5% (five percent) or greater ownership interest in the shares or capital of a juridical person, held or intended to be held for an uninterrupted period of at least twelve (12) months, where the Participation is subject to Corporate Tax or a similar tax at a rate not less than 9%, the interest entitles the holder to at least 5% of distributable profits and liquidation proceeds, and not more than 50% of the Participation's assets consist of ownership interests that would not themselves qualify. Income from a Participating Interest is exempt from Corporate Tax."
+      },
+      {
+        "section_id": "Art 30 & Art 37",
+        "heading": "Interest Deduction Limit and Tax Loss Relief",
+        "pages": "pp. 33, 40",
+        "text": "Article 30(1): Net Interest Expenditure is deductible up to 30% (thirty percent) of the Taxable Person's accounting EBITDA for the Tax Period. Article 37(2): Tax Losses carried forward may reduce the Taxable Income of a later Tax Period by no more than 75% (seventy-five percent) of that period's Taxable Income before loss relief. Article 37(3): Losses incurred before Corporate Tax commenced, or before the Person became a Taxable Person, cannot be relieved."
+      },
+      {
+        "section_id": "Art 40",
+        "heading": "Tax Group",
+        "pages": "p. 42",
+        "text": "Article 40(1): A Resident Parent Company may apply to form a Tax Group with Resident Subsidiaries where both are juridical persons, and the Parent owns at least 95% (ninety-five percent) of the share capital, holds at least 95% of the voting rights, and is entitled to at least 95% of the profits and net assets of each Subsidiary, directly or indirectly. Neither the Parent nor the Subsidiary may be an Exempt Person."
+      },
+      {
+        "section_id": "Art 53, Art 55, Art 56 & Art 57",
+        "heading": "Tax Returns, Transfer Pricing Files, Record Keeping and Tax Period",
+        "pages": "pp. 51-53",
+        "text": "Article 53(1): A Taxable Person must file a Tax Return no later than nine (9) months from the end of the relevant Tax Period. Article 55(3): Transfer pricing documentation (master file and local file) must be submitted within thirty (30) days of a request by the Federal Tax Authority. Article 56(1): A Taxable Person must keep records and documents for seven (7) years following the end of the Tax Period to which they relate. Article 57: The Tax Period is the Financial Year, which is the Gregorian calendar year or the twelve-month period for which the Taxable Person prepares financial statements."
+      }
+    ]
+  },
+  {
+    "doc_id": "DOC-UAE-03",
+    "title": "Ministerial Decision No. 73 of 2023 on Small Business Relief (Ministry of Finance announcement)",
+    "source_authority": "UAE Ministry of Finance",
+    "source_url": "https://mof.gov.ae/en/news/ministry-of-finance-issues-decision-on-small-business-relief-for-corporate-tax-purposes/",
+    "version": "v2023.04",
+    "status": "CURRENT",
+    "trust_tier": 2,
+    "effective_date": "2023-06-01",
+    "supersedes": [],
+    "page_note": "Web announcement (no page numbers). The decision itself is published in Arabic on mof.gov.ae.",
+    "sections": [
+      {
+        "section_id": "MD 73/2023",
+        "heading": "Small Business Relief Threshold and Eligibility",
+        "pages": "web page",
+        "text": "Ministerial Decision No. 73 of 2023 implements Article 21 of the Corporate Tax Law. A Resident Person may elect Small Business Relief where its Revenue is below AED 3 million (AED 3,000,000) in the relevant Tax Period and all previous Tax Periods; exceeding the threshold in any Tax Period ends eligibility. Relief applies to Tax Periods starting on or after 1 June 2023 and continues only for subsequent Tax Periods that end on or before 31 December 2026. Qualifying Free Zone Persons and members of Multinational Enterprise Groups (consolidated group revenue above AED 3.15 billion) cannot elect Small Business Relief. Tax losses and disallowed net interest expenditure from periods where relief is not elected can be carried forward to later periods where relief is not elected. Artificially separating a business so that each part stays under AED 3 million is treated as an arrangement under the general anti-abuse rule in Article 50(1)."
+      }
+    ]
+  },
+  {
+    "doc_id": "DOC-UAE-04",
+    "title": "DIFC Law No. 5 of 2020: Data Protection Law",
+    "source_authority": "Dubai International Financial Centre (DIFC), Commissioner of Data Protection",
+    "source_url": "https://government.ae/-/media/Documents-2022/Data_Protection_Law_final--DIFC.pdf",
+    "version": "v2020.07",
+    "status": "CURRENT",
+    "trust_tier": 1,
+    "effective_date": "2020-07-01",
+    "supersedes": [
+      "DIFC Law No. 1 of 2007"
+    ],
+    "page_note": "Printed page numbers of the law PDF.",
+    "sections": [
+      {
+        "section_id": "Art 1(2) & Art 4",
+        "heading": "Repeal of the 2007 Law and Commencement",
+        "pages": "p. 1",
+        "text": "Article 1(2): DIFC Law No. 5 of 2020 repeals and replaces the Data Protection Law, DIFC Law No. 1 of 2007, and all Regulations made under it. Article 4: The Law came into force on 1 July 2020. It was enacted by the Ruler of Dubai on 21 May 2020."
+      },
+      {
+        "section_id": "Art 16 & Art 17",
+        "heading": "Data Protection Officer",
+        "pages": "pp. 8-9",
+        "text": "Article 16(2): A DIFC Body (other than the Courts acting in their judicial capacity) must appoint a Data Protection Officer, and so must any Controller or Processor that performs High Risk Processing Activities on a systematic or regular basis. Other Controllers and Processors may appoint a DPO voluntarily, and the Commissioner may require one under Article 16(3)."
+      },
+      {
+        "section_id": "Art 33",
+        "heading": "Data Subject Requests",
+        "pages": "pp. 24-25",
+        "text": "Article 33(1): A Controller must respond to a data subject's request for access, rectification or erasure without charge and within one (1) month of the request. Article 33(7): For complex or numerous requests the Controller may extend the period by a further two (2) months, if it notifies the data subject within the first month and gives reasons. Article 33(12): The period does not start until the Controller has verified the requester's identity."
+      },
+      {
+        "section_id": "Art 41 & Art 42",
+        "heading": "Personal Data Breach Notification",
+        "pages": "p. 30",
+        "text": "Article 41(1): If a Personal Data Breach compromises a data subject's confidentiality, security or privacy, the Controller must notify the Commissioner of Data Protection as soon as practicable in the circumstances. The DIFC Law sets no fixed number of hours. A Processor must notify the Controller without undue delay. Article 42: Where a breach is likely to result in a high risk to the security or rights of data subjects, the Controller must also tell the affected data subjects as soon as practicable; an immediate risk of damage requires prompt communication."
+      }
+    ]
+  },
+  {
+    "doc_id": "DOC-UAE-05",
+    "title": "DIFC Data Protection Regulations (in force 1 July 2020)",
+    "source_authority": "Dubai International Financial Centre (DIFC), Commissioner of Data Protection",
+    "source_url": "https://edge.sitecorecloud.io/dubaiintern0078-difcexperie96c5-production-3253/media/project/difcexperiences/difc/difcwebsite/documents/services-documents/data_protection_regulations_2020.pdf",
+    "version": "v2020.07",
+    "status": "CURRENT",
+    "trust_tier": 1,
+    "effective_date": "2020-07-01",
+    "supersedes": [],
+    "page_note": "PDF page numbers.",
+    "sections": [
+      {
+        "section_id": "Reg 3",
+        "heading": "Notifications to the Commissioner",
+        "pages": "p. 5",
+        "text": "Regulation 3.1.3: A Controller must notify the Commissioner of its Personal Data Processing as soon as possible and in any event within fourteen (14) days of commencing the processing, renew the notification on every anniversary, and notify any change within fourteen (14) days. Regulation 3.2: Where the Law requires a notification but states no time limit, it must be filed within fourteen (14) days of the event."
+      },
+      {
+        "section_id": "Reg 7",
+        "heading": "Fines and Objections",
+        "pages": "p. 7",
+        "text": "Regulation 7.1: The Commissioner imposes a fine under Article 62(2) of the Law by written notice. Regulation 7.2.7: The administrative fines are set out in Schedule 2 of the Law. Regulation 7.3: The fine is not recovered as a debt if the person applies to the DIFC Court within thirty (30) days of the date the Commissioner confirms the decision and the Court finds the fine not payable."
+      },
+      {
+        "section_id": "Appendix 1",
+        "heading": "Notification Fees",
+        "pages": "p. 8",
+        "text": "Appendix 1 (Table of fees): Registration (notification) of processing costs USD 1,250 for Category I, USD 750 for Category II and USD 250 for Category III entities. Annual renewal of the registration costs USD 500, USD 250 and USD 100 respectively. Amendments to the registrable particulars cost USD 100, USD 50 and USD 10."
+      }
+    ]
+  },
+  {
+    "doc_id": "DOC-UAE-06",
+    "title": "ADGM Data Protection Regulations 2021 (Office of Data Protection overview)",
+    "source_authority": "Abu Dhabi Global Market (ADGM), Office of Data Protection",
+    "source_url": "https://assets.adgm.com/download/assets/ADGM+Data+Protection+Regulations+2021+Updated.pdf/146aa34858b011efb99a36e29b0f3a63",
+    "version": "v2021.08",
+    "status": "CURRENT",
+    "trust_tier": 2,
+    "effective_date": "2021-02-14",
+    "supersedes": [
+      "DOC-UAE-07"
+    ],
+    "page_note": "Slide numbers of the ODP 'DPR 2021 Update' deck (4 August 2021). The full Regulations text is on adgm.com.",
+    "sections": [
+      {
+        "section_id": "Slides 6 & 10",
+        "heading": "Enactment, Repeal of 2015 Regulations and Effective Dates",
+        "pages": "slides 6, 10",
+        "text": "ADGM enacted the Data Protection Regulations 2021 (DPR 2021) on 11 February 2021 and published them on 14 February 2021. DPR 2021 repeals the Data Protection Regulations 2015. Entities established after 14 February 2021 had a 6-month transition, with an effective date of 14 August 2021. Entities established on or before 14 February 2021 had a 1-year transition, with an effective date of 14 February 2022. DPR 2021 applies to registered entities and to ADGM public authorities."
+      },
+      {
+        "section_id": "Slides 9 & 11",
+        "heading": "Scope, DPO, DPIA and Breach Notification",
+        "pages": "slides 9, 11",
+        "text": "DPR 2021 applies to processing in the context of the activities of a Controller or Processor established in ADGM, regardless of whether the processing takes place in ADGM or not (extraterritorial scope, Article 3(1)). A Data Protection Officer must be appointed by entities whose core activities involve high-risk or large-scale processing. A Data Protection Impact Assessment (DPIA) is required where processing is likely to result in a high risk to individuals. Personal data breaches must be notified to the Office of Data Protection without undue delay and within 72 hours (slide 11). Controllers must put written safeguards in place with Processors (data processing agreements, audits, due diligence)."
+      },
+      {
+        "section_id": "Slides 11 & 15",
+        "heading": "International Transfers",
+        "pages": "slides 11, 15",
+        "text": "Under DPR 2021, permits and fees for transferring personal data out of ADGM were removed, and the sensitive data processing permit was removed. A transfer may rely on (1) an adequacy decision, for example for the European Union and the United Kingdom, (2) suitable safeguards such as Standard Contractual Clauses or Binding Corporate Rules, or (3) a derogation for infrequent transfers, such as the data subject's consent or necessity for performing a contract."
+      }
+    ]
+  },
+  {
+    "doc_id": "DOC-UAE-07",
+    "title": "ADGM Data Protection Regulations 2015 (legacy compliance summary)",
+    "source_authority": "Legacy internal summary of the ADGM 2015 regime (reconstructed from the ADGM ODP 2015 v 2021 comparison, slide 11)",
+    "source_url": "https://assets.adgm.com/download/assets/ADGM+Data+Protection+Regulations+2021+Updated.pdf/146aa34858b011efb99a36e29b0f3a63",
+    "version": "v2015",
+    "status": "SUPERSEDED",
+    "trust_tier": 3,
+    "effective_date": "2015-01-01",
+    "superseded_by": "DOC-UAE-06",
+    "page_note": "Describes the 2015 regime as listed in the '2015 DPR' column of slide 11. Repealed by DPR 2021.",
+    "sections": [
+      {
+        "section_id": "Legacy 2015 Summary",
+        "heading": "[SUPERSEDED] ADGM Data Protection Rules under the 2015 Regulations",
+        "pages": "slide 11",
+        "text": "[SUPERSEDED] Under the ADGM Data Protection Regulations 2015, the rules apply only to processing in ADGM. There is no specific obligation to appoint a Data Protection Officer and no specific obligation to carry out a Data Protection Impact Assessment. Processors have no specific obligations. Transferring personal data out of ADGM, and processing sensitive personal data, require a permit from the Office of Data Protection and payment of the permit fee. No fixed hour deadline for breach notification is set; notifications are made to the Office of Data Protection for various activities."
+      }
+    ]
+  }
+]

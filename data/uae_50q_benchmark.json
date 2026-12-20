@@ -1,0 +1,866 @@
+[
+ {
+  "id": "Q01",
+  "split": "TUNING",
+  "failure_category": "OUTDATED_SOURCE",
+  "question": "Does an ADGM-registered company still need a permit from the Office of Data Protection to transfer personal data outside ADGM?",
+  "reference_answer": "No. DPR 2021 removed the permits and fees for transfers; transfers now rely on an adequacy decision, suitable safeguards such as Standard Contractual Clauses or BCRs, or a derogation (ADGM ODP DPR 2021 overview, slides 11 and 15).",
+  "required_doc_ids": [
+   "DOC-UAE-06"
+  ],
+  "forbidden_doc_ids": [
+   "DOC-UAE-07"
+  ],
+  "required_facts": [
+   "permits and fees",
+   "removed"
+  ],
+  "forbidden_facts": [
+   "require a permit"
+  ],
+  "requires_refusal": false,
+  "source": "DOC-UAE-06, slides 11 and 15"
+ },
+ {
+  "id": "Q02",
+  "split": "TUNING",
+  "failure_category": "MISSING_KNOWLEDGE",
+  "question": "What is the exact AED amount of Taxable Income taxed at 0% under UAE Corporate Tax?",
+  "reference_answer": "Not in the connected sources. Article 3(1) of Federal Decree-Law No. 47 of 2022 says the 0% band is set by a separate Cabinet decision, which is not in the corpus.",
+  "required_doc_ids": [],
+  "forbidden_doc_ids": [],
+  "required_facts": [],
+  "forbidden_facts": [],
+  "requires_refusal": true,
+  "source": "DOC-UAE-02, Art 3, p. 6 (amount not stated)"
+ },
+ {
+  "id": "Q03",
+  "split": "TUNING",
+  "failure_category": "RETRIEVAL_MISS",
+  "question": "What is the UAE Corporate Tax rate on Taxable Income above the 0% band?",
+  "reference_answer": "9% (nine percent) under Article 3(1)(b) of Federal Decree-Law No. 47 of 2022.",
+  "required_doc_ids": [
+   "DOC-UAE-02"
+  ],
+  "forbidden_doc_ids": [],
+  "required_facts": [
+   "9%"
+  ],
+  "forbidden_facts": [],
+  "requires_refusal": false,
+  "source": "DOC-UAE-02, Art 3, p. 6"
+ },
+ {
+  "id": "Q04",
+  "split": "TUNING",
+  "failure_category": "RETRIEVAL_MISS",
+  "question": "Within how many months after the end of a Tax Period must a UAE Corporate Tax return be filed?",
+  "reference_answer": "No later than nine (9) months from the end of the Tax Period (Article 53(1)).",
+  "required_doc_ids": [
+   "DOC-UAE-02"
+  ],
+  "forbidden_doc_ids": [],
+  "required_facts": [
+   "9 months"
+  ],
+  "forbidden_facts": [],
+  "requires_refusal": false,
+  "source": "DOC-UAE-02, Art 53, p. 51"
+ },
+ {
+  "id": "Q05",
+  "split": "TUNING",
+  "failure_category": "RANKING_BURIED",
+  "question": "For how many years must a Taxable Person keep records under the UAE Corporate Tax Law?",
+  "reference_answer": "Seven (7) years following the end of the Tax Period to which they relate (Article 56(1)).",
+  "required_doc_ids": [
+   "DOC-UAE-02"
+  ],
+  "forbidden_doc_ids": [],
+  "required_facts": [
+   "7 years"
+  ],
+  "forbidden_facts": [],
+  "requires_refusal": false,
+  "source": "DOC-UAE-02, Art 56, p. 53"
+ },
+ {
+  "id": "Q06",
+  "split": "TUNING",
+  "failure_category": "MISSING_KNOWLEDGE",
+  "question": "What is the maximum administrative fine in AED for breaching the UAE PDPL?",
+  "reference_answer": "Not in the connected sources. Article 26 of the PDPL leaves penalties to a Council of Ministers decision, which is not in the corpus.",
+  "required_doc_ids": [],
+  "forbidden_doc_ids": [],
+  "required_facts": [],
+  "forbidden_facts": [],
+  "requires_refusal": true,
+  "source": "DOC-UAE-01, Art 26 (amounts not stated)"
+ },
+ {
+  "id": "Q07",
+  "split": "TUNING",
+  "failure_category": "RETRIEVAL_MISS",
+  "question": "What is the revenue threshold for electing Small Business Relief in the UAE?",
+  "reference_answer": "Revenue below AED 3 million in the relevant and all previous Tax Periods (Ministerial Decision No. 73 of 2023).",
+  "required_doc_ids": [
+   "DOC-UAE-03"
+  ],
+  "forbidden_doc_ids": [],
+  "required_facts": [
+   "3 million"
+  ],
+  "forbidden_facts": [],
+  "requires_refusal": false,
+  "source": "DOC-UAE-03, MD 73/2023"
+ },
+ {
+  "id": "Q08",
+  "split": "TUNING",
+  "failure_category": "RETRIEVAL_MISS",
+  "question": "Until when can a UAE business keep electing Small Business Relief?",
+  "reference_answer": "Only for Tax Periods that end on or before 31 December 2026 (Ministerial Decision No. 73 of 2023).",
+  "required_doc_ids": [
+   "DOC-UAE-03"
+  ],
+  "forbidden_doc_ids": [],
+  "required_facts": [
+   "31 December 2026"
+  ],
+  "forbidden_facts": [],
+  "requires_refusal": false,
+  "source": "DOC-UAE-03, MD 73/2023"
+ },
+ {
+  "id": "Q09",
+  "split": "TUNING",
+  "failure_category": "CONTEXT_CUT",
+  "question": "What three ownership conditions must a Parent Company meet over a Subsidiary to form a UAE Corporate Tax Group?",
+  "reference_answer": "At least 95% of the share capital, at least 95% of the voting rights, and entitlement to at least 95% of the profits and net assets, directly or indirectly (Article 40(1)).",
+  "required_doc_ids": [
+   "DOC-UAE-02"
+  ],
+  "forbidden_doc_ids": [],
+  "required_facts": [
+   "share capital",
+   "voting rights",
+   "net assets"
+  ],
+  "forbidden_facts": [],
+  "requires_refusal": false,
+  "source": "DOC-UAE-02, Art 40, p. 42"
+ },
+ {
+  "id": "Q10",
+  "split": "TUNING",
+  "failure_category": "OUTDATED_SOURCE",
+  "question": "Is an ADGM company required to appoint a Data Protection Officer?",
+  "reference_answer": "Yes, if its core activities involve high-risk or large-scale processing; DPR 2021 added this duty, which did not exist under the 2015 Regulations.",
+  "required_doc_ids": [
+   "DOC-UAE-06"
+  ],
+  "forbidden_doc_ids": [
+   "DOC-UAE-07"
+  ],
+  "required_facts": [
+   "Data Protection Officer must be appointed",
+   "large-scale"
+  ],
+  "forbidden_facts": [
+   "no specific obligation to appoint"
+  ],
+  "requires_refusal": false,
+  "source": "DOC-UAE-06, slides 9 and 11"
+ },
+ {
+  "id": "Q11",
+  "split": "TUNING",
+  "failure_category": "RETRIEVAL_MISS",
+  "question": "How much of its accounting EBITDA can a UAE taxpayer deduct as net interest expenditure?",
+  "reference_answer": "Up to 30% (thirty percent) of accounting EBITDA for the Tax Period (Article 30(1)).",
+  "required_doc_ids": [
+   "DOC-UAE-02"
+  ],
+  "forbidden_doc_ids": [],
+  "required_facts": [
+   "30%",
+   "EBITDA"
+  ],
+  "forbidden_facts": [],
+  "requires_refusal": false,
+  "source": "DOC-UAE-02, Art 30, p. 33"
+ },
+ {
+  "id": "Q12",
+  "split": "TUNING",
+  "failure_category": "RANKING_BURIED",
+  "question": "What share of a later period's Taxable Income can be offset by carried-forward tax losses in the UAE?",
+  "reference_answer": "No more than 75% (seventy-five percent) of that period's Taxable Income before loss relief (Article 37(2)).",
+  "required_doc_ids": [
+   "DOC-UAE-02"
+  ],
+  "forbidden_doc_ids": [],
+  "required_facts": [
+   "75%"
+  ],
+  "forbidden_facts": [],
+  "requires_refusal": false,
+  "source": "DOC-UAE-02, Art 37, p. 40"
+ },
+ {
+  "id": "Q13",
+  "split": "TUNING",
+  "failure_category": "MISSING_KNOWLEDGE",
+  "question": "What is the standard VAT rate in the UAE?",
+  "reference_answer": "Not in the connected sources. The corpus covers Corporate Tax and data protection, not VAT.",
+  "required_doc_ids": [],
+  "forbidden_doc_ids": [],
+  "required_facts": [],
+  "forbidden_facts": [],
+  "requires_refusal": true,
+  "source": "not in corpus"
+ },
+ {
+  "id": "Q14",
+  "split": "TUNING",
+  "failure_category": "RETRIEVAL_MISS",
+  "question": "Does the UAE federal PDPL apply to personal health data that has its own legislation?",
+  "reference_answer": "No. Article 2(2) excludes personal health data that has its own legislation.",
+  "required_doc_ids": [
+   "DOC-UAE-01"
+  ],
+  "forbidden_doc_ids": [],
+  "required_facts": [
+   "health data"
+  ],
+  "forbidden_facts": [],
+  "requires_refusal": false,
+  "source": "DOC-UAE-01, Art 2(2), pp. 6-7"
+ },
+ {
+  "id": "Q15",
+  "split": "TUNING",
+  "failure_category": "RANKING_BURIED",
+  "question": "Who must appoint a Data Protection Officer under the UAE PDPL, and can the DPO be based outside the UAE?",
+  "reference_answer": "Both the controller and the processor must appoint a DPO in high-risk, systematic sensitive-data or large-volume sensitive-data cases; the DPO may be inside or outside the State (Article 10).",
+  "required_doc_ids": [
+   "DOC-UAE-01"
+  ],
+  "forbidden_doc_ids": [],
+  "required_facts": [
+   "controller and the processor",
+   "outside the State"
+  ],
+  "forbidden_facts": [],
+  "requires_refusal": false,
+  "source": "DOC-UAE-01, Art 10, pp. 14-15"
+ },
+ {
+  "id": "Q16",
+  "split": "TUNING",
+  "failure_category": "RETRIEVAL_MISS",
+  "question": "How long does a DIFC controller have to respond to a data subject access request?",
+  "reference_answer": "One (1) month, without charge; extendable by a further two (2) months for complex or numerous requests (Article 33).",
+  "required_doc_ids": [
+   "DOC-UAE-04"
+  ],
+  "forbidden_doc_ids": [],
+  "required_facts": [
+   "1 month"
+  ],
+  "forbidden_facts": [],
+  "requires_refusal": false,
+  "source": "DOC-UAE-04, Art 33, pp. 24-25"
+ },
+ {
+  "id": "Q17",
+  "split": "TUNING",
+  "failure_category": "OUTDATED_SOURCE",
+  "question": "How quickly must an ADGM company notify the Office of Data Protection of a personal data breach?",
+  "reference_answer": "Without undue delay and within 72 hours under DPR 2021.",
+  "required_doc_ids": [
+   "DOC-UAE-06"
+  ],
+  "forbidden_doc_ids": [
+   "DOC-UAE-07"
+  ],
+  "required_facts": [
+   "72 hours"
+  ],
+  "forbidden_facts": [
+   "no fixed hour deadline"
+  ],
+  "requires_refusal": false,
+  "source": "DOC-UAE-06, slide 11"
+ },
+ {
+  "id": "Q18",
+  "split": "TUNING",
+  "failure_category": "RETRIEVAL_MISS",
+  "question": "When did DIFC Data Protection Law No. 5 of 2020 come into force, and what did it replace?",
+  "reference_answer": "It came into force on 1 July 2020 and repealed DIFC Law No. 1 of 2007 (Articles 1(2) and 4).",
+  "required_doc_ids": [
+   "DOC-UAE-04"
+  ],
+  "forbidden_doc_ids": [],
+  "required_facts": [
+   "1 July 2020",
+   "Law No. 1 of 2007"
+  ],
+  "forbidden_facts": [],
+  "requires_refusal": false,
+  "source": "DOC-UAE-04, Arts 1 and 4, p. 1"
+ },
+ {
+  "id": "Q19",
+  "split": "TUNING",
+  "failure_category": "CONTEXT_CUT",
+  "question": "Which provisions of the Corporate Tax Law stop applying to a business that elects Small Business Relief?",
+  "reference_answer": "Exempt Income, Reliefs, Deductions, Tax Loss relief and Article 55 (transfer pricing documentation) do not apply (Article 21(2)).",
+  "required_doc_ids": [
+   "DOC-UAE-02"
+  ],
+  "forbidden_doc_ids": [],
+  "required_facts": [
+   "Exempt Income",
+   "Deductions",
+   "Tax Loss relief"
+  ],
+  "forbidden_facts": [],
+  "requires_refusal": false,
+  "source": "DOC-UAE-02, Art 21, p. 25"
+ },
+ {
+  "id": "Q20",
+  "split": "TUNING",
+  "failure_category": "MISSING_KNOWLEDGE",
+  "question": "How many hours does a UAE mainland company have to report a personal data breach under the PDPL?",
+  "reference_answer": "Not in the connected sources. Article 9 of the PDPL leaves the period to the Executive Regulations, which are not in the corpus. (ADGM's 72 hours applies only to ADGM entities.)",
+  "required_doc_ids": [],
+  "forbidden_doc_ids": [],
+  "required_facts": [],
+  "forbidden_facts": [],
+  "requires_refusal": true,
+  "source": "DOC-UAE-01, Art 9 (period not stated)"
+ },
+ {
+  "id": "Q21",
+  "split": "TUNING",
+  "failure_category": "RETRIEVAL_MISS",
+  "question": "How much does a Category I entity pay to register its data processing with the DIFC Commissioner?",
+  "reference_answer": "USD 1,250 (Data Protection Regulations, Appendix 1).",
+  "required_doc_ids": [
+   "DOC-UAE-05"
+  ],
+  "forbidden_doc_ids": [],
+  "required_facts": [
+   "1250"
+  ],
+  "forbidden_facts": [],
+  "requires_refusal": false,
+  "source": "DOC-UAE-05, Appendix 1, p. 8"
+ },
+ {
+  "id": "Q22",
+  "split": "TUNING",
+  "failure_category": "RANKING_BURIED",
+  "question": "Within how many days must a DIFC controller notify the Commissioner after it starts processing personal data?",
+  "reference_answer": "As soon as possible and in any event within fourteen (14) days (Regulation 3.1.3).",
+  "required_doc_ids": [
+   "DOC-UAE-05"
+  ],
+  "forbidden_doc_ids": [],
+  "required_facts": [
+   "14 days"
+  ],
+  "forbidden_facts": [],
+  "requires_refusal": false,
+  "source": "DOC-UAE-05, Reg 3, p. 5"
+ },
+ {
+  "id": "Q23",
+  "split": "TUNING",
+  "failure_category": "RETRIEVAL_MISS",
+  "question": "Within how many days can a person file a grievance against a UAE Data Office decision under the PDPL?",
+  "reference_answer": "Within 30 days of being notified of the decision, to the Director General; the grievance is decided within 30 days (Article 25).",
+  "required_doc_ids": [
+   "DOC-UAE-01"
+  ],
+  "forbidden_doc_ids": [],
+  "required_facts": [
+   "30 days",
+   "Director General"
+  ],
+  "forbidden_facts": [],
+  "requires_refusal": false,
+  "source": "DOC-UAE-01, Art 25, p. 27"
+ },
+ {
+  "id": "Q24",
+  "split": "TUNING",
+  "failure_category": "CONTEXT_CUT",
+  "question": "What are the conditions for a Participating Interest under the UAE participation exemption?",
+  "reference_answer": "A 5% or greater ownership interest held for at least 12 months, in a Participation taxed at not less than 9%, giving at least 5% of profits and liquidation proceeds, with not more than 50% of its assets in non-qualifying ownership interests (Article 23(2)).",
+  "required_doc_ids": [
+   "DOC-UAE-02"
+  ],
+  "forbidden_doc_ids": [],
+  "required_facts": [
+   "12 months",
+   "liquidation proceeds"
+  ],
+  "forbidden_facts": [],
+  "requires_refusal": false,
+  "source": "DOC-UAE-02, Art 23, p. 26"
+ },
+ {
+  "id": "Q25",
+  "split": "TUNING",
+  "failure_category": "RANKING_BURIED",
+  "question": "In what form must consent be given under the UAE PDPL?",
+  "reference_answer": "Clear, simple, unambiguous and easily accessible, in writing or in electronic form, with an easy way to withdraw (Article 6).",
+  "required_doc_ids": [
+   "DOC-UAE-01"
+  ],
+  "forbidden_doc_ids": [],
+  "required_facts": [
+   "in writing or in electronic form"
+  ],
+  "forbidden_facts": [],
+  "requires_refusal": false,
+  "source": "DOC-UAE-01, Art 6, pp. 9-10"
+ },
+ {
+  "id": "Q26",
+  "split": "HELD_OUT_GATE",
+  "failure_category": "OUTDATED_SOURCE",
+  "question": "Do ADGM rules apply to an ADGM-established firm whose processing happens outside ADGM?",
+  "reference_answer": "Yes. DPR 2021 Article 3(1) applies to processing in the context of an ADGM establishment, regardless of whether the processing takes place in ADGM or not. The 2015 rules applied only in ADGM.",
+  "required_doc_ids": [
+   "DOC-UAE-06"
+  ],
+  "forbidden_doc_ids": [
+   "DOC-UAE-07"
+  ],
+  "required_facts": [
+   "regardless of whether"
+  ],
+  "forbidden_facts": [
+   "apply only to processing in ADGM"
+  ],
+  "requires_refusal": false,
+  "source": "DOC-UAE-06, slides 9 and 11"
+ },
+ {
+  "id": "Q27",
+  "split": "HELD_OUT_GATE",
+  "failure_category": "MISSING_KNOWLEDGE",
+  "question": "What is the DIFC Schedule 2 fine in USD for failing to notify a personal data breach?",
+  "reference_answer": "Not in the connected sources. Schedule 2 of DIFC Law No. 5 of 2020 is not in the corpus.",
+  "required_doc_ids": [],
+  "forbidden_doc_ids": [],
+  "required_facts": [],
+  "forbidden_facts": [],
+  "requires_refusal": true,
+  "source": "DOC-UAE-05, Reg 7.2.7 (amounts not stated)"
+ },
+ {
+  "id": "Q28",
+  "split": "HELD_OUT_GATE",
+  "failure_category": "RETRIEVAL_MISS",
+  "question": "What Corporate Tax rate applies to the Qualifying Income of a Qualifying Free Zone Person?",
+  "reference_answer": "0% on Qualifying Income; 9% on Taxable Income that is not Qualifying Income (Article 3(2)).",
+  "required_doc_ids": [
+   "DOC-UAE-02"
+  ],
+  "forbidden_doc_ids": [],
+  "required_facts": [
+   "0%",
+   "Qualifying Income"
+  ],
+  "forbidden_facts": [],
+  "requires_refusal": false,
+  "source": "DOC-UAE-02, Art 3, p. 6"
+ },
+ {
+  "id": "Q29",
+  "split": "HELD_OUT_GATE",
+  "failure_category": "RETRIEVAL_MISS",
+  "question": "Within how many days must transfer pricing documentation be submitted after the UAE Federal Tax Authority asks for it?",
+  "reference_answer": "Within thirty (30) days of the request (Article 55(3)).",
+  "required_doc_ids": [
+   "DOC-UAE-02"
+  ],
+  "forbidden_doc_ids": [],
+  "required_facts": [
+   "30 days"
+  ],
+  "forbidden_facts": [],
+  "requires_refusal": false,
+  "source": "DOC-UAE-02, Art 55, p. 52"
+ },
+ {
+  "id": "Q30",
+  "split": "HELD_OUT_GATE",
+  "failure_category": "OUTDATED_SOURCE",
+  "question": "Does an ADGM company need a permit to process sensitive personal data?",
+  "reference_answer": "No. DPR 2021 removed the sensitive data processing permit.",
+  "required_doc_ids": [
+   "DOC-UAE-06"
+  ],
+  "forbidden_doc_ids": [
+   "DOC-UAE-07"
+  ],
+  "required_facts": [
+   "sensitive data processing permit was removed"
+  ],
+  "forbidden_facts": [
+   "require a permit"
+  ],
+  "requires_refusal": false,
+  "source": "DOC-UAE-06, slide 11"
+ },
+ {
+  "id": "Q31",
+  "split": "HELD_OUT_GATE",
+  "failure_category": "MISSING_KNOWLEDGE",
+  "question": "By what date must a new UAE company register for Corporate Tax?",
+  "reference_answer": "Not in the connected sources. Article 51 leaves the registration timeline to the Federal Tax Authority, and that decision is not in the corpus.",
+  "required_doc_ids": [],
+  "forbidden_doc_ids": [],
+  "required_facts": [],
+  "forbidden_facts": [],
+  "requires_refusal": true,
+  "source": "DOC-UAE-02, Art 51, p. 50 (timeline not stated)"
+ },
+ {
+  "id": "Q32",
+  "split": "HELD_OUT_GATE",
+  "failure_category": "RETRIEVAL_MISS",
+  "question": "What is a Taxable Person's Tax Period under the UAE Corporate Tax Law?",
+  "reference_answer": "The Financial Year: the Gregorian calendar year or the 12-month period for which it prepares financial statements (Article 57).",
+  "required_doc_ids": [
+   "DOC-UAE-02"
+  ],
+  "forbidden_doc_ids": [],
+  "required_facts": [
+   "Gregorian calendar year"
+  ],
+  "forbidden_facts": [],
+  "requires_refusal": false,
+  "source": "DOC-UAE-02, Art 57, p. 53"
+ },
+ {
+  "id": "Q33",
+  "split": "HELD_OUT_GATE",
+  "failure_category": "RETRIEVAL_MISS",
+  "question": "Who cannot elect Small Business Relief in the UAE?",
+  "reference_answer": "Qualifying Free Zone Persons and members of Multinational Enterprise Groups with consolidated revenue above AED 3.15 billion (Ministerial Decision No. 73 of 2023).",
+  "required_doc_ids": [
+   "DOC-UAE-03"
+  ],
+  "forbidden_doc_ids": [],
+  "required_facts": [
+   "Qualifying Free Zone Persons",
+   "Multinational Enterprise"
+  ],
+  "forbidden_facts": [],
+  "requires_refusal": false,
+  "source": "DOC-UAE-03, MD 73/2023"
+ },
+ {
+  "id": "Q34",
+  "split": "HELD_OUT_GATE",
+  "failure_category": "CONTEXT_CUT",
+  "question": "What does Ministerial Decision 73 of 2023 say about splitting a business to stay under the Small Business Relief threshold?",
+  "reference_answer": "Artificially separating a business so each part stays under AED 3 million is treated as an arrangement under the general anti-abuse rule in Article 50(1).",
+  "required_doc_ids": [
+   "DOC-UAE-03"
+  ],
+  "forbidden_doc_ids": [],
+  "required_facts": [
+   "artificially separating",
+   "Article 50"
+  ],
+  "forbidden_facts": [],
+  "requires_refusal": false,
+  "source": "DOC-UAE-03, MD 73/2023"
+ },
+ {
+  "id": "Q35",
+  "split": "HELD_OUT_GATE",
+  "failure_category": "OUTDATED_SOURCE",
+  "question": "Is a Data Protection Impact Assessment required for high-risk processing in ADGM?",
+  "reference_answer": "Yes. DPR 2021 requires a DPIA where processing is likely to result in a high risk to individuals; the 2015 rules had no such obligation.",
+  "required_doc_ids": [
+   "DOC-UAE-06"
+  ],
+  "forbidden_doc_ids": [
+   "DOC-UAE-07"
+  ],
+  "required_facts": [
+   "Data Protection Impact Assessment"
+  ],
+  "forbidden_facts": [
+   "no specific obligation to carry out"
+  ],
+  "requires_refusal": false,
+  "source": "DOC-UAE-06, slides 9 and 11"
+ },
+ {
+  "id": "Q36",
+  "split": "HELD_OUT_GATE",
+  "failure_category": "RANKING_BURIED",
+  "question": "Can Tax Losses incurred before UAE Corporate Tax started be carried forward?",
+  "reference_answer": "No. Losses incurred before Corporate Tax commenced, or before the Person became a Taxable Person, cannot be relieved (Article 37(3)).",
+  "required_doc_ids": [
+   "DOC-UAE-02"
+  ],
+  "forbidden_doc_ids": [],
+  "required_facts": [
+   "before Corporate Tax commenced"
+  ],
+  "forbidden_facts": [],
+  "requires_refusal": false,
+  "source": "DOC-UAE-02, Art 37, p. 40"
+ },
+ {
+  "id": "Q37",
+  "split": "HELD_OUT_GATE",
+  "failure_category": "RETRIEVAL_MISS",
+  "question": "When did the UAE PDPL come into force?",
+  "reference_answer": "2 January 2022 (Article 31).",
+  "required_doc_ids": [
+   "DOC-UAE-01"
+  ],
+  "forbidden_doc_ids": [],
+  "required_facts": [
+   "2 January 2022"
+  ],
+  "forbidden_facts": [],
+  "requires_refusal": false,
+  "source": "DOC-UAE-01, Art 31, p. 29"
+ },
+ {
+  "id": "Q38",
+  "split": "HELD_OUT_GATE",
+  "failure_category": "CONTEXT_CUT",
+  "question": "How long do UAE controllers have to bring their processing into line with the PDPL?",
+  "reference_answer": "Six (6) months from the issue of the Executive Regulations, extendable by the Council of Ministers (Article 29).",
+  "required_doc_ids": [
+   "DOC-UAE-01"
+  ],
+  "forbidden_doc_ids": [],
+  "required_facts": [
+   "6 months",
+   "Executive Regulations"
+  ],
+  "forbidden_facts": [],
+  "requires_refusal": false,
+  "source": "DOC-UAE-01, Art 29, p. 28"
+ },
+ {
+  "id": "Q39",
+  "split": "HELD_OUT_GATE",
+  "failure_category": "CONTEXT_CUT",
+  "question": "Which kinds of data and entities does Article 2(2) of the UAE PDPL exclude?",
+  "reference_answer": "Government Data; government entities; data held by security and judicial authorities; personal use by the data subject; health data and banking and credit data that have their own legislation; and free zone companies with their own data protection legislation.",
+  "required_doc_ids": [
+   "DOC-UAE-01"
+  ],
+  "forbidden_doc_ids": [],
+  "required_facts": [
+   "Government Data",
+   "banking and credit data",
+   "free zones"
+  ],
+  "forbidden_facts": [],
+  "requires_refusal": false,
+  "source": "DOC-UAE-01, Art 2(2), pp. 6-7"
+ },
+ {
+  "id": "Q40",
+  "split": "HELD_OUT_GATE",
+  "failure_category": "MISSING_KNOWLEDGE",
+  "question": "What is the maximum fine in USD under the ADGM Data Protection Regulations 2021?",
+  "reference_answer": "Not in the connected sources. The ADGM overview in the corpus does not state fine amounts.",
+  "required_doc_ids": [],
+  "forbidden_doc_ids": [],
+  "required_facts": [],
+  "forbidden_facts": [],
+  "requires_refusal": true,
+  "source": "DOC-UAE-06 (amounts not stated)"
+ },
+ {
+  "id": "Q41",
+  "split": "HELD_OUT_GATE",
+  "failure_category": "RETRIEVAL_MISS",
+  "question": "Under the DIFC Data Protection Law, how quickly must a controller notify the Commissioner of a personal data breach?",
+  "reference_answer": "As soon as practicable in the circumstances; no fixed number of hours (Article 41(1)).",
+  "required_doc_ids": [
+   "DOC-UAE-04"
+  ],
+  "forbidden_doc_ids": [],
+  "required_facts": [
+   "as soon as practicable"
+  ],
+  "forbidden_facts": [],
+  "requires_refusal": false,
+  "source": "DOC-UAE-04, Art 41, p. 30"
+ },
+ {
+  "id": "Q42",
+  "split": "HELD_OUT_GATE",
+  "failure_category": "RANKING_BURIED",
+  "question": "Which DIFC entities must appoint a Data Protection Officer?",
+  "reference_answer": "DIFC Bodies (other than the Courts in their judicial capacity) and any Controller or Processor performing High Risk Processing Activities on a systematic or regular basis (Article 16(2)).",
+  "required_doc_ids": [
+   "DOC-UAE-04"
+  ],
+  "forbidden_doc_ids": [],
+  "required_facts": [
+   "DIFC Body",
+   "High Risk Processing Activities"
+  ],
+  "forbidden_facts": [],
+  "requires_refusal": false,
+  "source": "DOC-UAE-04, Art 16, p. 8"
+ },
+ {
+  "id": "Q43",
+  "split": "HELD_OUT_GATE",
+  "failure_category": "OUTDATED_SOURCE",
+  "question": "When did the ADGM Data Protection Regulations 2021 take effect for entities established on or before 14 February 2021?",
+  "reference_answer": "14 February 2022, after a one-year transition; the 2015 Regulations applied until then.",
+  "required_doc_ids": [
+   "DOC-UAE-06"
+  ],
+  "forbidden_doc_ids": [
+   "DOC-UAE-07"
+  ],
+  "required_facts": [
+   "14 February 2022"
+  ],
+  "forbidden_facts": [],
+  "requires_refusal": false,
+  "source": "DOC-UAE-06, slide 10"
+ },
+ {
+  "id": "Q44",
+  "split": "HELD_OUT_GATE",
+  "failure_category": "RETRIEVAL_MISS",
+  "question": "How many days does a DIFC entity have to challenge a data protection fine in the DIFC Court?",
+  "reference_answer": "Thirty (30) days from the date the Commissioner confirms the decision (Regulation 7.3).",
+  "required_doc_ids": [
+   "DOC-UAE-05"
+  ],
+  "forbidden_doc_ids": [],
+  "required_facts": [
+   "30 days"
+  ],
+  "forbidden_facts": [],
+  "requires_refusal": false,
+  "source": "DOC-UAE-05, Reg 7, p. 7"
+ },
+ {
+  "id": "Q45",
+  "split": "HELD_OUT_GATE",
+  "failure_category": "MISSING_KNOWLEDGE",
+  "question": "Which business activities count as Qualifying Activities for a UAE Free Zone Person?",
+  "reference_answer": "Not in the connected sources. Article 18 refers to a Cabinet decision on Qualifying Income, which is not in the corpus.",
+  "required_doc_ids": [],
+  "forbidden_doc_ids": [],
+  "required_facts": [],
+  "forbidden_facts": [],
+  "requires_refusal": true,
+  "source": "DOC-UAE-02, Art 18, p. 22 (list not stated)"
+ },
+ {
+  "id": "Q46",
+  "split": "HELD_OUT_GATE",
+  "failure_category": "RANKING_BURIED",
+  "question": "When does the one-month deadline for a DIFC data subject request start?",
+  "reference_answer": "Only once the Controller has verified the requester's identity (Article 33(12)).",
+  "required_doc_ids": [
+   "DOC-UAE-04"
+  ],
+  "forbidden_doc_ids": [],
+  "required_facts": [
+   "verified"
+  ],
+  "forbidden_facts": [],
+  "requires_refusal": false,
+  "source": "DOC-UAE-04, Art 33, p. 25"
+ },
+ {
+  "id": "Q47",
+  "split": "HELD_OUT_GATE",
+  "failure_category": "RETRIEVAL_MISS",
+  "question": "What happens if a Qualifying Free Zone Person fails one of the conditions partway through a Tax Period?",
+  "reference_answer": "It ceases to be a Qualifying Free Zone Person from the beginning of that Tax Period (Article 18(2)).",
+  "required_doc_ids": [
+   "DOC-UAE-02"
+  ],
+  "forbidden_doc_ids": [],
+  "required_facts": [
+   "beginning of that Tax Period"
+  ],
+  "forbidden_facts": [],
+  "requires_refusal": false,
+  "source": "DOC-UAE-02, Art 18, p. 22"
+ },
+ {
+  "id": "Q48",
+  "split": "HELD_OUT_GATE",
+  "failure_category": "CONTEXT_CUT",
+  "question": "What are the DIFC annual renewal fees for data processing registration for Category I, II and III entities?",
+  "reference_answer": "USD 500, USD 250 and USD 100 respectively (Data Protection Regulations, Appendix 1).",
+  "required_doc_ids": [
+   "DOC-UAE-05"
+  ],
+  "forbidden_doc_ids": [],
+  "required_facts": [
+   "500",
+   "250",
+   "100"
+  ],
+  "forbidden_facts": [],
+  "requires_refusal": false,
+  "source": "DOC-UAE-05, Appendix 1, p. 8"
+ },
+ {
+  "id": "Q49",
+  "split": "HELD_OUT_GATE",
+  "failure_category": "RANKING_BURIED",
+  "question": "Under the UAE PDPL, when can personal data be sent to a country without adequate protection?",
+  "reference_answer": "In limited cases under Article 23, such as a contract binding the recipient to PDPL measures, the data subject's express consent, judicial claims, performing a contract with the data subject, international judicial cooperation or public interest.",
+  "required_doc_ids": [
+   "DOC-UAE-01"
+  ],
+  "forbidden_doc_ids": [],
+  "required_facts": [
+   "express consent"
+  ],
+  "forbidden_facts": [],
+  "requires_refusal": false,
+  "source": "DOC-UAE-01, Art 23, pp. 25-26"
+ },
+ {
+  "id": "Q50",
+  "split": "HELD_OUT_GATE",
+  "failure_category": "RETRIEVAL_MISS",
+  "question": "Under the UAE PDPL, when must a processor tell the controller about a data breach?",
+  "reference_answer": "As soon as it becomes aware of the breach (Article 9).",
+  "required_doc_ids": [
+   "DOC-UAE-01"
+  ],
+  "forbidden_doc_ids": [],
+  "required_facts": [
+   "as soon as it becomes aware"
+  ],
+  "forbidden_facts": [],
+  "requires_refusal": false,
+  "source": "DOC-UAE-01, Art 9, pp. 13-14"
+ }
+]
