@@ -1,0 +1,144 @@
+[
+  {
+    "doc_id": "DOC-IND-01",
+    "title": "Digital Personal Data Protection (DPDP) Act, 2023 (Act No. 22 of 2023)",
+    "source_authority": "Ministry of Electronics and Information Technology (MeitY), Government of India",
+    "version": "v2023.08",
+    "status": "CURRENT",
+    "trust_tier": 1,
+    "effective_date": "2023-08-11",
+    "supersedes": ["DOC-IND-04"],
+    "sections": [
+      {
+        "section_id": "Sec 2 & Sec 3",
+        "heading": "Scope, Definitions, Digital Personal Data, and Extra-Territorial Application",
+        "text": "Section 2(t): 'Personal data' means any data about an individual who is identifiable by or in relation to such data. Unlike the superseded IT (SPDI) Rules 2011, the DPDP Act 2023 applies uniformly to all digital personal data and abolishes the separate sub-classification of 'Sensitive Personal Data or Information (SPDI)'. Section 2(f): 'Child' means an individual who has not completed the age of eighteen (18) years. Section 3(a): The Act applies to the processing of digital personal data within the territory of India where the personal data is collected in digital form, or collected in non-digital form and digitized subsequently. It does NOT apply to offline paper records that are never digitized. Section 3(b): The Act also applies to processing of digital personal data outside the territory of India if such processing is in connection with any activity related to offering of goods or services to Data Principals within the territory of India."
+      },
+      {
+        "section_id": "Sec 5 & Sec 6",
+        "heading": "Notice, Free & Specific Consent, Language Options, Withdrawal, and Consent Managers",
+        "text": "Section 5(2): Where a Data Principal has given consent to the Data Fiduciary before the commencement of this Act, the Data Fiduciary shall give a notice informing the Data Principal of the personal data processed, the purpose, and the manner of exercising rights as soon as reasonably practicable. Section 5(3): The Data Fiduciary shall give the Data Principal the option to access the contents of the notice in English or any of the twenty-two (22) languages specified in the Eighth Schedule to the Constitution of India. Section 6(1): Consent given by the Data Principal shall be free, specific, informed, unconditional and unambiguous with a clear affirmative action, and shall signify an agreement to the processing of her personal data for the specified purpose and be limited to such personal data as is necessary for such specified purpose (bundled consent for unnecessary data is invalid). Section 6(6): The withdrawal of consent shall not affect the legality of processing of the personal data based on consent before its withdrawal. Section 6(7)-(9): A Data Principal may give, manage, review or withdraw her consent to the Data Fiduciary through a Consent Manager, who shall be accountable to the Data Principal and registered with the Data Protection Board of India."
+      },
+      {
+        "section_id": "Sec 7 & Sec 8",
+        "heading": "Certain Legitimate Uses, Data Processor Contracts, Fiduciary Liability, and Erasure",
+        "text": "Section 7(i): A Data Fiduciary may process personal data of a Data Principal without separate consent for the purposes of employment or those related to safeguarding the employer from loss or liability, such as prevention of corporate espionage, maintenance of confidentiality, or provision of any service or benefit sought by a Data Principal who is an employee. Section 8(1): A Data Fiduciary shall, irrespective of any agreement to the contrary or failure of a Data Principal to carry out her duties, be responsible for complying with the provisions of this Act and the rules made thereunder in respect of any processing undertaken by it or on its behalf by a Data Processor. Section 8(2): A Data Fiduciary may engage, appoint, use or otherwise involve a Data Processor to process personal data on its behalf only under a valid contract. Section 8(7): A Data Fiduciary shall erase personal data upon the Data Principal withdrawing her consent or as soon as it is reasonable to assume that the specified purpose is no longer being served, whichever is earlier, unless retention is necessary for compliance with any law for the time being in force."
+      },
+      {
+        "section_id": "Sec 9 & Sec 10",
+        "heading": "Processing of Personal Data of Children and Significant Data Fiduciary (SDF) Obligations",
+        "text": "Section 9(1): The Data Fiduciary shall, before processing any personal data of a child (under 18 years of age) or a person with disability who has a lawful guardian, obtain verifiable consent of the parent of such child or the lawful guardian. Section 9(2): A Data Fiduciary shall not undertake such processing of personal data that is likely to cause any detrimental effect on the well-being of a child. Section 9(3): A Data Fiduciary shall not undertake tracking or behavioral monitoring of children or targeted advertising directed at children. Section 10(2): A Significant Data Fiduciary (SDF) notified by the Central Government must fulfill additional obligations: (a) appoint a Data Protection Officer (DPO) who shall represent the SDF and be based in India; (b) appoint an independent data auditor to carry out data audit; and (c) undertake periodic Data Protection Impact Assessments (DPIAs) and periodic audits."
+      },
+      {
+        "section_id": "Sec 13, 14, 15, 16 & 17",
+        "heading": "Grievance Exhaustion, Nomination, Data Principal Duties, Cross-Border Negative List, and Startup Exemptions",
+        "text": "Section 13(3): A Data Principal shall exhaust the opportunity of redressing her grievance through the Data Fiduciary's or Consent Manager's grievance redressal mechanism before approaching the Data Protection Board of India. Section 14(1): A Data Principal shall have the right to nominate any other individual, who shall, in the event of death or incapacity of the Data Principal, exercise the rights of the Data Principal under this Act. Section 15: Duties of Data Principal include not registering a false or frivolous grievance or complaint and not furnishing false particulars or impersonating another person. Section 16(1): Cross-border transfers of personal data outside India are permitted by default except to such country or territory outside India as may be notified by the Central Government on a restricted negative list (blacklist model). Section 17(3): The Central Government may, having regard to the volume and nature of personal data processed, notify certain Data Fiduciaries, including startups, to whom the provisions of Section 5, sub-sections (3) and (7) of Section 8, and Sections 10 and 11 shall not apply."
+      },
+      {
+        "section_id": "Sec 29, 32, 34, 39 & Schedule",
+        "heading": "Appeals to TDSAT, Voluntary Undertakings, Consolidated Fund, Bar of Civil Courts, and Statutory Penalty Schedule",
+        "text": "Section 29: Any person aggrieved by an order or direction made by the Data Protection Board of India may prefer an appeal before the Appellate Tribunal, which is the Telecom Disputes Settlement and Appellate Tribunal (TDSAT), within sixty (60) days. Section 32: The Board may accept a voluntary undertaking in respect of any matter related to observance of the provisions of this Act; acceptance bars further proceedings unless the undertaking is breached. Section 34: All sums realized by way of penalties imposed by the Board under this Act shall be credited to the Consolidated Fund of India. Section 39: No civil court shall have jurisdiction to entertain any suit or proceeding in respect of any matter which the Board is empowered by or under this Act to determine, and no injunction shall be granted by any court. THE SCHEDULE (Maximum Monetary Penalties under Section 33): Entry 1: Breach in observing the obligation of Data Fiduciary to take reasonable security safeguards to prevent personal data breach under Section 8(5) — Penalty up to Rs. 250 Crore (₹250 Crore). Entry 2: Breach in observing the obligation to give the Board or affected Data Principal notice of a personal data breach under Section 8(6) — Penalty up to Rs. 200 Crore (₹200 Crore). Entry 3: Breach in observance of additional obligations in relation to children under Section 9 — Penalty up to Rs. 200 Crore (₹200 Crore). Entry 4: Breach in observance of additional obligations of Significant Data Fiduciary under Section 10 — Penalty up to Rs. 150 Crore (₹150 Crore). Entry 5: Breach in observance of the duties of Data Principal under Section 15 (such as false or frivolous grievance) — Penalty up to Rs. 10,000 (₹10,000). Entry 6: Breach of any term of voluntary undertaking accepted by the Board under Section 32 — Penalty up to the extent applicable for the breach, up to Rs. 50 Crore (₹50 Crore). Entry 7: Breach of any other provision of this Act or the rules made thereunder — Residual penalty up to Rs. 50 Crore (₹50 Crore)."
+      }
+    ]
+  },
+  {
+    "doc_id": "DOC-IND-02",
+    "title": "Digital Personal Data Protection (DPDP) Rules & Operational Framework",
+    "source_authority": "Ministry of Electronics and Information Technology (MeitY)",
+    "version": "v2025.11",
+    "status": "CURRENT",
+    "trust_tier": 1,
+    "effective_date": "2025-11-14",
+    "supersedes": ["DOC-IND-05"],
+    "sections": [
+      {
+        "section_id": "Rule 1 & Transition Schedule",
+        "heading": "Phased 18-Month Implementation Timeline",
+        "text": "Rule 1: Institutional provisions establishing the Data Protection Board of India and its digital portal take effect immediately upon notification, while core operational compliance obligations for Data Fiduciaries (notice, consent management, erasure workflows, and security safeguards) follow a phased eighteen (18) month transition period from the date of notification."
+      },
+      {
+        "section_id": "Rule 7",
+        "heading": "Mandatory 72-Hour Personal Data Breach Notification Protocol",
+        "text": "Rule 7: On becoming aware of any personal data breach, the Data Fiduciary shall immediately intimate the Data Protection Board of India and each affected Data Principal without delay, and shall submit detailed investigation findings, root cause analysis, mitigation measures, and remedial steps taken to the Data Protection Board within seventy-two (72) hours of becoming aware of the breach. Any legacy internal policy allowing a 7-day reporting window is strictly invalid and non-compliant."
+      },
+      {
+        "section_id": "Consent Manager Schedule",
+        "heading": "Consent Manager Registration & Net Worth Requirements",
+        "text": "Consent Manager Registration Schedule: An applicant seeking registration as a Consent Manager with the Data Protection Board of India must be a company incorporated in India, maintain a minimum net worth of not less than Rs. 2 Crore (₹2 Crore), operate a certified interoperable technical platform enabling Data Principals to give, review, and withdraw consent, and maintain strict conflict-of-interest insulation from Data Fiduciaries."
+      }
+    ]
+  },
+  {
+    "doc_id": "DOC-IND-03",
+    "title": "RBI Consolidated Digital Lending Directions & Guidelines",
+    "source_authority": "Reserve Bank of India (RBI)",
+    "version": "v2025.05",
+    "status": "CURRENT",
+    "trust_tier": 1,
+    "effective_date": "2025-05-08",
+    "supersedes": ["DOC-IND-05"],
+    "sections": [
+      {
+        "section_id": "Para 3 & Para 5",
+        "heading": "Direct Bank Account Flow (No LSP Pool Accounts) and Key Fact Statement (KFS / APR)",
+        "text": "Paragraph 3 (Loan Disbursal and Servicing): All loan disbursals and repayments are required to be executed only between the bank accounts of the borrower and the Regulated Entity (RE) without any pass-through or pool account of the Lending Service Provider (LSP) or any third party. Holding borrower repayments in an LSP escrow or pool account even temporarily for 48 hours is strictly prohibited. Paragraph 5 (Key Fact Statement and APR): Regulated Entities must provide a standardized Key Fact Statement (KFS) to the borrower before executing the loan contract. Paragraph 5.2: The KFS must prominently disclose the Annual Percentage Rate (APR), representing the all-inclusive annual cost of credit to the borrower. Any fee, charge, or penal charge not explicitly mentioned in the KFS cannot be charged by the Regulated Entity to the borrower at any stage during the term of the loan."
+      },
+      {
+        "section_id": "Para 7, Para 8 & Para 10",
+        "heading": "Prohibition on Auto Credit Limit Increases, Cooling-Off Period, and LSP Data & Biometric Restrictions",
+        "text": "Paragraph 7: Automatic increase in credit limit unless explicit consent of the borrower is taken on record for each such increase is strictly prohibited. Paragraph 8 (Cooling-Off / Look-Up Period): A borrower shall be given an explicit option to exit a digital loan by paying the principal and the proportionate APR without any penalty during a statutory cooling-off period, which shall not be less than three (3) days for loans with a tenor of seven (7) days or more, and not less than one (1) day for loans with a tenor of less than seven (7) days. Paragraph 10 (Data Storage & Biometrics): Lending Service Providers (LSPs) and Digital Lending Apps (DLAs) shall not store personal data of borrowers except some minimal basic data (such as name, address, contact information) that may be required to carry out their operations. No biometric data or full credit card credentials can be stored or cached in the systems associated with the DLA or LSP. Paragraph 10.2 (Mobile Phone Permissions): DLAs must desist from accessing mobile phone resources such as file and media, contact lists, call logs, and telephony functions. Only one-time access to camera, microphone, or location may be taken with explicit consent of the borrower solely for onboarding/KYC requirements."
+      }
+    ]
+  },
+  {
+    "doc_id": "DOC-IND-04",
+    "title": "Information Technology (Reasonable Security Practices and Procedures and Sensitive Personal Data or Information) Rules, 2011",
+    "source_authority": "Department of Information Technology (Historical Archive)",
+    "version": "v2011.04",
+    "status": "SUPERSEDED",
+    "trust_tier": 3,
+    "effective_date": "2011-04-11",
+    "superseded_by": "DOC-IND-01",
+    "sections": [
+      {
+        "section_id": "Rule 3 & Sec 43A (Legacy 2011)",
+        "heading": "[SUPERSEDED] Legacy SPDI Definition and Old Penalty Cap",
+        "text": "[HISTORICAL / SUPERSEDED BY DPDP ACT 2023] Under the 2011 IT SPDI Rules and Section 43A of the IT Act, strict consent and security rules applied only to 'Sensitive Personal Data or Information (SPDI)' such as passwords, financial bank details, medical records, and biometric data, while basic personal data (names and phone numbers) was exempt from SPDI rules. Adjudicating officers under the old regime handled claims up to Rs. 5 Crore (₹5 Crore) for failure to protect SPDI."
+      }
+    ]
+  },
+  {
+    "doc_id": "DOC-IND-05",
+    "title": "Internal FinTech Compliance Draft Wiki (2022 Legacy Operations Manual)",
+    "source_authority": "Internal Draft Wiki (Unverified Legacy Document)",
+    "version": "v2022.01",
+    "status": "SUPERSEDED",
+    "trust_tier": 3,
+    "effective_date": "2022-01-15",
+    "superseded_by": "DOC-IND-02, DOC-IND-03",
+    "sections": [
+      {
+        "section_id": "Legacy FAQ 4 & 9",
+        "heading": "[SUPERSEDED] Outdated 7-Day Breach Window and LSP Escrow / Biometric Caching",
+        "text": "[OUTDATED INTERNAL DRAFT - DO NOT USE FOR COMPLIANCE] Question: What is our breach notification window and maximum penalty? Answer: Under our 2022 internal guideline, teams have up to 7 days (168 hours) after discovering a customer database breach to notify regulators, and maximum regulatory exposure is capped at ₹5 Crore under the 2011 IT SPDI Rules. Furthermore, our Lending Service Provider (LSP) partner is permitted to cache customer biometric templates locally for faster repeat login and may hold borrower EMI repayments in an LSP escrow pool account for up to 48 hours before settling with the NBFC."
+      }
+    ]
+  },
+  {
+    "doc_id": "DOC-IND-06",
+    "title": "MeitY Advisory Note on Startup Exemptions under Section 17(3) of the DPDP Act",
+    "source_authority": "Ministry of Electronics and Information Technology (MeitY)",
+    "version": "v2025.12",
+    "status": "CURRENT",
+    "trust_tier": 2,
+    "effective_date": "2025-12-01",
+    "supersedes": [],
+    "sections": [
+      {
+        "section_id": "Advisory Clause 2",
+        "heading": "Exempted Sections for Notified DPIIT Startups",
+        "text": "Under Section 17(3) of the DPDP Act 2023, the Central Government may notify eligible startups (having regard to the volume and nature of personal data processed) that are exempt from complying with: Section 5 (Notice requirements), Section 8(3) (completeness, accuracy and consistency when data is used to make a decision affecting the Data Principal), Section 8(7) (mandatory erasure upon withdrawal), Section 10 (Significant Data Fiduciary obligations), and Section 11 (Right to access information about personal data). However, notified startups are NEVER exempt from Section 8(5) (reasonable security safeguards — ₹250 Crore penalty) or Section 8(6) (breach notification — ₹200 Crore penalty)."
+      }
+    ]
+  }
+]

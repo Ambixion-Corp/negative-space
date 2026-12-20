@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Secrets — never commit
+.env
+.env.*
+*.pem
+*.key
+service-account*.json
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Office lock files
+~$*
+
+# Local-only files (kept on the founder's machine, not shared)
+.agents/
+NegativeSpace_AI_Trust_and_Evaluation_Layer_Analysis.md
+PROJECT.md
+ORIGINAL_REQUEST.md
+
+# NegativeSpace runtime
+.cache/
+runs/*/report.html
