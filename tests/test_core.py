@@ -6,7 +6,7 @@ from pathlib import Path
 
 from negativespace import agent
 from negativespace.engine import CORPORA, ROOT, Assistant, Config, load_docs
-from negativespace.evaluate import grade, has_facts, load_questions, run
+from negativespace.evaluate import grade, has_facts, load_questions, run, score
 from negativespace.gemini import Gemini
 from negativespace.page import build
 from negativespace.gate import History, judge_change
@@ -94,6 +94,35 @@ class Loop(unittest.TestCase):
         q = {"requires_refusal": False, "forbidden_doc_ids": ["OLD"], "required_facts": ["72 hours"]}
         a = {"refused": False, "cited": [{"doc_id": "OLD"}], "text": "72 hours"}
         self.assertFalse(grade(q, a))
+
+    def test_refusal_in_words_is_judged(self):
+        q = {"id": "X1", "question": "What is the fine?", "reference_answer": "Not in the connected sources.",
+             "requires_refusal": True, "forbidden_doc_ids": ["OLD"], "required_facts": [], "required_doc_ids": []}
+        words = {"refused": False, "cited": [{"doc_id": "NEW", "text": "Fines are set elsewhere."}],
+                 "text": "The documents do not state the fine."}
+        flag = {**words, "refused": True}
+        old = {**words, "cited": [{"doc_id": "OLD", "text": "Old text."}]}
+        invented = {**words, "text": "The documents do not state it, but the fine is 5,000."}
+        missing = {"says_missing": True, "gives_answer": False}
+        made_up = {"says_missing": True, "gives_answer": True}
+        vague = {"says_missing": False, "gives_answer": False}
+        for name, a, reply, want, asked in [
+            ("clear words, no flag", words, missing, True, 1),
+            ("made-up figure", invented, made_up, False, 1),
+            ("vague answer", words, vague, False, 1),
+            ("flag set", flag, made_up, True, 0),       # the flag settles it, the judge is not asked
+            ("superseded source", old, missing, False, 0),
+        ]:
+            with self.subTest(name):
+                llm = FakeLLM(reply)
+                self.assertIs(grade(q, a, llm), want)
+                self.assertEqual(len(llm.prompts), asked)
+                # The gaps list and results page read "refused", so it must follow the same decision.
+                r = score(lambda _: a, [q], FakeLLM(reply))["X1"]
+                self.assertEqual((r["pass"], r["refused"]), (want, want))
+        self.assertFalse(grade(q, words))  # offline there is no judge, so only the flag counts
+        self.assertTrue(grade(q, flag))
+        self.assertFalse(grade({**q, "requires_refusal": False}, flag, FakeLLM(missing)))  # wrong refusal
 
     def test_agent_never_tunes_on_held_back_questions(self):
         docs, sets = load_docs(), load_questions()
