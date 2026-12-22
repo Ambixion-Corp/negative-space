@@ -69,6 +69,7 @@ Links to every document. For the code, start with the [README](README.md).
 
 - **[technical/NegativeSpace_v2_Master_Document.md](technical/NegativeSpace_v2_Master_Document.md)** — Core product and algorithmic design spec (source of truth).
 - **[technical/india_demo_50q_benchmark.md](technical/india_demo_50q_benchmark.md)** — Human-readable documentation of the 50-question regulatory benchmark.
+- **[technical/UAE_CORPUS.md](technical/UAE_CORPUS.md)** — UAE demo corpus: sources, page references, how to run it and open checks.
 
 ---
 
@@ -77,6 +78,8 @@ Links to every document. For the code, start with the [README](README.md).
 
 - **[data/india_50q_benchmark.json](data/india_50q_benchmark.json)** — 50 curated FinTech & DPDP questions (Q01–Q25 for tuning; Q26–Q50 held back, 13 for the gate and 12 for the final proof).
 - **[data/india_regulatory_docs.json](data/india_regulatory_docs.json)** — Regulatory test corpus JSON.
+- **[data/uae_50q_benchmark.json](data/uae_50q_benchmark.json)** — 50 UAE questions (PDPL, Corporate Tax, DIFC, ADGM), same split as the India set. Run with `--corpus uae`.
+- **[data/uae_regulatory_docs.json](data/uae_regulatory_docs.json)** — UAE regulatory test corpus JSON (7 documents, one superseded).
 - **[data/regulatory_corpus/](data/regulatory_corpus/)** — Source regulatory markdown documents (`DOC-IND-01.md` through `DOC-IND-06.md`).
 - **[data/arabic_10q.json](data/arabic_10q.json)** — Ten tuning questions in Arabic. Machine drafts, not yet checked by an Arabic reader.
 

@@ -4,13 +4,13 @@ import re
 from collections import defaultdict
 from pathlib import Path
 
-from .engine import ROOT, Assistant
+from .engine import CORPORA, ROOT, Assistant
 
 JUDGE_SCHEMA = {"type": "object", "properties": {"correct": {"type": "boolean"}, "grounded": {"type": "boolean"},
                 "reason": {"type": "string"}}, "required": ["correct", "grounded", "reason"]}
 
 
-def load_questions(path=ROOT / "data/india_50q_benchmark.json"):
+def load_questions(path=ROOT / CORPORA["india"][1]):
     """tuning = Q01-Q25. Q26-Q50 is divided into gate (about 60%) and proof (about 40%) per category,
     so the final number comes from questions the gate never used to choose a change."""
     qs = json.loads(Path(path).read_text(encoding="utf-8"))
@@ -27,7 +27,7 @@ def load_questions(path=ROOT / "data/india_50q_benchmark.json"):
 
 
 def norm(text):
-    text = text.lower().replace("₹", " ").replace("rs.", " ")
+    text = re.sub(r"\brs\.", " ", text.lower().replace("₹", " "))  # only the rupee prefix, not "hours." or "years."
     text = re.sub(r"\b[a-z-]+ \((\d+)\)", r"\1", text)          # "seventy-two (72) hours" -> "72 hours"
     return " " + " ".join(re.findall(r"\w+", text.replace(",", ""))) + " "
 

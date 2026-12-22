@@ -3,7 +3,7 @@ import json
 from dataclasses import replace
 
 from . import agent
-from .engine import ROOT, Assistant, Config, load_docs
+from .engine import CORPORA, ROOT, Assistant, Config, load_docs
 from .evaluate import load_questions, passed, run
 from .gate import History
 
@@ -26,6 +26,7 @@ def setting(text):
 def main():
     p = argparse.ArgumentParser(prog="negativespace")
     p.add_argument("--gemini", action="store_true", help="use Gemini; default is offline keyword search")
+    p.add_argument("--corpus", choices=sorted(CORPORA), default="india", help="which documents and questions to use")
     s = p.add_subparsers(dest="cmd", required=True)
     s.add_parser("tune", help="run the agent loop")
     s.add_parser("try", help="put your own change through the gate").add_argument("set", nargs="+", type=setting)
@@ -41,6 +42,8 @@ def main():
     c.add_argument("--again", action="store_true")
     a = p.parse_args()
 
+    if a.cmd == "arabic" and a.corpus != "india":
+        p.error("the Arabic check uses the India questions; run it without --corpus")
     if a.cmd == "arabic" and not a.gemini:
         p.error("the Arabic check needs --gemini: offline keyword search cannot match Arabic to English text")
     if a.cmd == "compare":
@@ -54,8 +57,11 @@ def main():
     if a.gemini and a.cmd not in ("history", "rollback"):
         from .gemini import Gemini
         llm = Gemini()
-    docs, sets = load_docs(), load_questions()
-    h = History(ROOT / "runs" / ("gemini" if a.gemini else "offline") / "history.jsonl")
+    docs_file, questions_file = CORPORA[a.corpus]
+    docs, sets = load_docs(ROOT / docs_file), load_questions(ROOT / questions_file)
+    mode = "gemini" if a.gemini else "offline"
+    # The India runs keep their original folder so existing histories stay valid.
+    h = History(ROOT / "runs" / (mode if a.corpus == "india" else f"{mode}-{a.corpus}") / "history.jsonl")
     h.check()
     if a.cmd == "tune":
         return agent.tune(h, docs, sets, llm)
