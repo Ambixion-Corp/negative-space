@@ -18,6 +18,7 @@ An agent that takes a company's document assistant, tests it, works out why answ
 | 6 | UAE documents and 50 new questions | Official UAE sources with page references, plus one outdated circular | Navin | Drafted: 7 documents, 50 questions, `--corpus uae`. Page checks and a real outdated circular still needed, see [`UAE_CORPUS.md`](UAE_CORPUS.md) |
 | 7 | Web page and Cloud Run hosting | Live before/after, gate log, history, gap report | Purvansh | Local results page built; hosting not started |
 | 8 | Pilot company, deck, 3-minute video | One real assistant tested; video shows a real run | Andy, Aashim | Not started |
+| 9 | Web search | Finds its own sites, reads up to 5, shows quotes and says if they agree | Navin | First version, not yet agreed with the team |
 
 Steps 3 to 8 can start in parallel once step 2 has run, except 8's video, which needs 7.
 
