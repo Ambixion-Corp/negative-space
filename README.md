@@ -45,6 +45,18 @@ Start with `--gemini ask "..."` to check the key works. Each run stops after 300
 NS_MAX_CALLS=2000 uv run --no-project --env-file .env --with dspy==3.5.1 --with optuna python -m negativespace --gemini compare
 ```
 
+To let it search the web by itself, ask any question. It finds the sites, reads up to 5 and says whether they agree. Search uses Tavily, which works without a key at a low rate; put a free `TAVILY_API_KEY` in `.env` for more.
+
+```bash
+uv run --no-project --env-file .env python -m negativespace --gemini web "What is the standard VAT rate in the UAE?"
+```
+
+Many official documents are PDFs. NS skips them unless you add the optional `pypdf` library:
+
+```bash
+uv run --no-project --env-file .env --with pypdf==7.4.2 python -m negativespace --gemini web "What is the standard VAT rate in the UAE?"
+```
+
 A full Gemini `tune` takes hundreds of calls, so it may need more than one run.
 
 The plan and who does what: [`technical/BUILD_PLAN.md`](technical/BUILD_PLAN.md).

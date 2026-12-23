@@ -34,6 +34,7 @@ def main():
     s.add_parser("rollback", help="go back to an earlier version").add_argument("version", type=int)
     s.add_parser("gaps", help="list tuning questions the documents cannot answer")
     s.add_parser("ask").add_argument("question")
+    s.add_parser("web", help="search the web, read up to 5 sites and compare them (needs --gemini)").add_argument("question")
     s.add_parser("proof", help="baseline vs current on the untouched questions").add_argument("--again", action="store_true")
     s.add_parser("arabic", help="same questions in English and Arabic (needs --gemini)")
     s.add_parser("page", help="write a results page you can open in a browser")
@@ -53,10 +54,17 @@ def main():
             from .compare import compare
         except ImportError:
             p.error("DSPy is not installed. Add --with dspy==3.5.1 --with optuna to the uv command")
+    if a.cmd == "web" and not a.gemini:
+        p.error("web search needs --gemini to read and compare the pages")
     llm = None
     if a.gemini and a.cmd not in ("history", "rollback"):
         from .gemini import Gemini
         llm = Gemini()
+    if a.cmd == "web":
+        from .web import ask_web, report, save
+        result = ask_web(a.question, llm)
+        print(f"{report(result)}\n\nSaved: {save(result)}")
+        return
     docs_file, questions_file = CORPORA[a.corpus]
     docs, sets = load_docs(ROOT / docs_file), load_questions(ROOT / questions_file)
     mode = "gemini" if a.gemini else "offline"
