@@ -26,7 +26,8 @@ class FakeGemini:
     def ask(self, prompt, schema):
         self.asked += 1
         self.seen.append(prompt)
-        return {"answer": "x", "refused": False, "citations": [1], "correct": True, "grounded": True}
+        return {"answer": "x", "refused": False, "citations": [1], "correct": True, "grounded": True,
+                "says_missing": False, "gives_answer": True}
 
     def chat(self, system, turns, temperature):
         self.asked += 1
